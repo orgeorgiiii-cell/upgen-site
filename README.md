@@ -13,6 +13,12 @@
 - `js/main.js` — Меню, scroll-reveal, multi-layer parallax
 - `images/` — Фото преподавателя и брендбук
 
+## Контакты
+
+- Telegram: https://t.me/Georgg_e
+- MAX: https://max.ru/u/f9LHodD0cOIknkLMK1hevhCAzqgGsjR_mEcuz97IzgdhOxgTdtcufkfqY4A
+- Email: or.georgii@mail.ru
+
 ## Цвета (бренд + ТЗ)
 
 | Название | HEX |
