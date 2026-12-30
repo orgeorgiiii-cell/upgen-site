@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Правила обучения UPGEN: формат занятий, оплата, переносы, домашние задания, общение и конфиденциальность." />
+  <title>Правила обучения — UPGEN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;560;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .rules-highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0 3rem; }
+    .rules-highlight { background: rgba(247, 244, 235, 0.06); border: 1px solid rgba(180, 154, 104, 0.25); border-radius: 16px; padding: 1.25rem 1.5rem; text-align: center; }
+    .rules-highlight strong { display: block; font-family: var(--font-display); font-size: 1.35rem; color: var(--gold-light); margin-bottom: 0.35rem; }
+    .rules-highlight span { font-size: 0.9rem; opacity: 0.8; }
+    .rules-block { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 1.75rem 1.75rem 1.5rem; margin-bottom: 1.25rem; }
+    .section-light .rules-block { background: #fff; border-color: rgba(31,31,35,0.06); box-shadow: 0 8px 30px rgba(0,0,0,0.04); }
+    .rules-block h3 { margin-bottom: 1rem; font-size: 1.25rem; }
+    .rules-block ul { display: grid; gap: 0.7rem; }
+    .rules-block li { position: relative; padding-left: 1.15rem; opacity: 0.9; font-size: 0.98rem; line-height: 1.55; }
+    .rules-block li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+    .rules-goal { margin-top: 2.5rem; padding: 1.75rem; border-radius: 16px; background: linear-gradient(135deg, rgba(100,6,26,0.15), rgba(180,154,104,0.12)); border: 1px solid rgba(180,154,104,0.3); text-align: center; }
+    .rules-goal p { font-family: var(--font-display); font-size: 1.2rem; line-height: 1.4; margin-bottom: 0.75rem; }
+    .rules-note { font-size: 0.9rem; opacity: 0.75; max-width: 52em; margin: 1.5rem auto 0; text-align: center; }
+    @media (max-width: 768px) { .rules-highlights { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="UPGEN">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="8" y="14" width="28" height="22" rx="4" fill="#F7F4EB" stroke="#B49A68" stroke-width="2"/>
+          <rect x="12" y="18" width="20" height="12" rx="1.5" fill="#64061A"/>
+          <circle cx="22" cy="24" r="2.5" fill="#B49A68"/>
+          <path d="M18 10 L24 4 L30 10" stroke="#B49A68" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M24 4 V10" stroke="#B49A68" stroke-width="2"/>
+          <circle cx="36" cy="12" r="3" fill="#B49A68"/>
+        </svg>
+        UP<span class="gold">GEN</span>
+      </a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="learning.html">Обучение</a>
+        <a href="about.html">О преподавателе</a>
+        <a href="rules.html" class="active">Правила</a>
+        <a href="collaboration.html">Сотрудничество</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <a href="contacts.html" class="nav-cta">Связаться</a>
+      <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <a href="index.html">Главная</a>
+    <a href="learning.html">Обучение</a>
+    <a href="about.html">О преподавателе</a>
+    <a href="rules.html">Правила</a>
+    <a href="collaboration.html">Сотрудничество</a>
+    <a href="contacts.html">Контакты</a>
+  </div>
+  <main>
+    <section class="hero" style="min-height:auto;padding:8rem 0 3rem">
+      <div class="container" style="text-align:center;max-width:720px">
+        <div class="section-label" style="justify-content:center">Правила обучения</div>
+        <h1 class="reveal">Понятные договорённости</h1>
+        <p class="lead reveal reveal-delay-1" style="margin-inline:auto;color:rgba(247,244,235,0.88)">Для учеников, родителей и преподавателя. Чтобы обучение было комфортным и организованным.</p>
+        <div class="rules-highlights reveal reveal-delay-2">
+          <div class="rules-highlight"><strong>45 минут</strong><span>длительность занятия</span></div>
+          <div class="rules-highlight"><strong>Google Meet</strong><span>формат онлайн-встреч</span></div>
+          <div class="rules-highlight"><strong>Classroom</strong><span>материалы и домашние</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-light">
+      <div class="container" style="max-width:800px">
+        <article class="rules-block reveal"><h3>1. Формат и организация занятий</h3><ul>
+          <li>Занятия проходят онлайн на платформе Google Meet. Продолжительность одного занятия — 45 минут.</li>
+          <li>Для каждого ученика создаётся аккаунт или доступ к Google Classroom, где размещаются учебные материалы и домашние задания.</li>
+          <li>Обучение может проходить индивидуально или в мини-группе. Индивидуальный формат выстраивается под цели и темп конкретного ученика. В мини-группе основное внимание уделяется разбору тем и вопросов участников.</li>
+          <li>Первое пробное занятие проводится бесплатно и индивидуально. После него, по желанию родителя, можно выбрать дальнейшее индивидуальное обучение или мини-группу.</li>
+        </ul></article>
+        <article class="rules-block reveal"><h3>2. Оплата и учебные пакеты</h3><ul>
+          <li>Основной учебный пакет — 10 занятий. Оплата пакета производится полностью до начала его использования.</li>
+          <li>После каждых 10 занятий проводится итоговая проверочная работа, помогающая оценить освоение материала и определить дальнейшие учебные задачи.</li>
+          <li>Сертификат об окончании обучения не выдаётся.</li>
+        </ul></article>
+        <article class="rules-block reveal"><h3>3. Переносы, отмены и опоздания</h3><ul>
+          <li>Если занятие необходимо перенести, предупредите преподавателя не менее чем за 24 часа до его начала.</li>
+          <li>Если ученик отсутствует и заранее не предупредил о пропуске, занятие считается проведённым и списывается.</li>
+          <li>Если ученик предупреждает об опоздании, занятие заканчивается в первоначально согласованное время: его продолжительность сокращается на время опоздания.</li>
+          <li>Если преподаватель не может провести занятие, родитель выбирает удобный вариант: перенос занятия или возврат оплаты за него.</li>
+          <li>Если ученик не подключился к Google Meet, преподаватель ожидает до 15 минут. После этого занятие считается пропущенным, если стороны заранее не договорились иначе.</li>
+        </ul></article>
+        <article class="rules-block reveal"><h3>4. Домашние задания и обратная связь</h3><ul>
+          <li>После каждого занятия преподаватель размещает домашнее задание или дополнительные материалы в Google Classroom.</li>
+          <li>Домашняя работа проверяется в течение 24 часов после её отправки, если стороны не согласовали другой срок.</li>
+          <li>Родители получают обратную связь о ходе обучения не реже одного раза в неделю.</li>
+          <li>Родители могут присутствовать на занятии по предварительной договорённости с преподавателем.</li>
+        </ul></article>
+        <article class="rules-block reveal"><h3>5. Технические обстоятельства</h3><ul>
+          <li>Если во время занятия возникают технические проблемы, которые мешают продолжать урок, стороны согласовывают перенос или другое удобное решение.</li>
+          <li>Ученик по возможности заранее проверяет интернет-соединение, устройство, микрофон и ссылку на встречу.</li>
+        </ul></article>
+        <article class="rules-block reveal"><h3>6. Общение и правила поведения</h3><ul>
+          <li>Общение с родителями ведётся в Telegram в заранее согласованное рабочее время.</li>
+          <li>На занятиях важно уважительно общаться с преподавателем и другими участниками, не перебивать и не мешать учебному процессу.</li>
+          <li>Дополнительные материалы и ссылки, необходимые для обучения, размещаются в Google Classroom.</li>
+        </ul></article>
+        <article class="rules-block reveal"><h3>7. Изменение формата и конфиденциальность</h3><ul>
+          <li>Изменение выбранного формата обучения (индивидуально или мини-группа) согласовывается после завершения оплаченного курса или пакета занятий.</li>
+          <li>Информация об ученике и его учебных результатах не публикуется и не передаётся посторонним лицам без согласия родителя или законного представителя.</li>
+          <li>Запись занятия может быть предоставлена родителям, если такая возможность заранее согласована.</li>
+        </ul></article>
+        <div class="rules-goal reveal"><p>Главная цель правил — сделать обучение понятным, комфортным и организованным для всех участников.</p></div>
+        <p class="rules-note reveal">Документ описывает организационные правила обучения UPGEN Biology. Индивидуальные договорённости, не противоречащие этим правилам, можно согласовать с преподавателем заранее.</p>
+        <div style="text-align:center;margin-top:2.5rem" class="reveal"><a href="contacts.html" class="btn btn-dark">Связаться с преподавателем</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">UP<span class="gold">GEN</span></a><p>Онлайн-школа, где уроки ведут школьники.</p></div>
+        <div class="footer-col"><h4>Разделы</h4><a href="learning.html">Обучение</a><a href="about.html">О преподавателе</a><a href="rules.html">Правила</a><a href="collaboration.html">Сотрудничество</a><a href="contacts.html">Контакты</a></div>
+        <div class="footer-col"><h4>Связь</h4><a href="mailto:or.georgii@mail.ru">or.georgii@mail.ru</a><a href="https://t.me/Georgg_e" target="_blank" rel="noopener">Telegram</a><a href="https://max.ru/u/f9LHodD0cOIknkLMK1hevhCAzqgGsjR_mEcuz97IzgdhOxgTdtcufkfqY4A" target="_blank" rel="noopener">MAX</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 UPGEN</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
